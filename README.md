@@ -8,11 +8,7 @@ Photo-led static B2B homepage (HTML, CSS, JavaScript). No build step. Responsive
 - `js/main.js` – categories, product data and specs (from the Biotrix catalogue), menus, search, form checks
 - `img/` – product photos (`<product-id>.jpg`), `logo.jpg`, `helix.jpg`
 
-## Run locally
-Open `index.html`, or run `python3 -m http.server` and visit http://localhost:8000
 
-## Publish for a demo (GitHub Pages)
-Settings → Pages → Deploy from branch → `main` / root.
 
 ## Editing
 - Add or change a product: edit the `P` list at the top of `js/main.js` and add `img/<id>.jpg`.
